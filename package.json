@@ -8,6 +8,10 @@
   },
   "scripts": {
     "check": "node src/check-scenario.mjs fixtures/scenario.json",
-    "test": "node --test"
+    "test": "node --test",
+    "demo": "node src/demo.mjs"
+  },
+  "exports": {
+    ".": "./src/index.mjs"
   }
 }
